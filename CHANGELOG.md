@@ -4,6 +4,21 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses
 semantic versioning.
 
+## [1.4.1] - 2026-12-01
+
+### Security
+
+- Rebuilt the committed Linux zipapp from source containing the IPv4-mapped
+  IPv6 policy fix. A target such as `::ffff:10.1.2.3` is now checked against
+  IPv4 deny and allow CIDRs before connecting.
+- Removed the stale unsigned Windows executables from the repository. Build
+  them with the Windows build workflow or from source with the pinned
+  PyInstaller toolchain.
+
+### Changed
+
+- Version and build metadata updated to 1.4.1 / 20261201.1406.
+
 ## [1.4.0] - 2026-11-03
 
 ### Added

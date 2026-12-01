@@ -19,6 +19,9 @@ __pycache__/
 node_modules/
 dist/
 build/
+PortScanner.exe
+PortScannerCLI.exe
+PortScanner-windows-x64.zip
 
 # Lokala editorer och loggar
 .vscode/

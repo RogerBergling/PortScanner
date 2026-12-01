@@ -47,21 +47,22 @@ input and edge-case coverage.
 
 ## Windows executables
 
-The checked-in executables are release artifacts. Rebuild them through the
-`Windows build` GitHub Actions workflow, not by hand on an unverified machine.
-After a rebuild:
+Windows executables are build artifacts, not tracked files. Build them through
+the `Windows build` GitHub Actions workflow, not by hand on an unverified
+machine. After a build:
 
 1. Download the artifact from the workflow run.
 2. Verify both executables and the generated checksums.
-3. Update `PortScanner.exe`, `PortScannerCLI.exe`, and `SHA256SUMS` together.
+3. Distribute the reviewed artifact; do not commit it to the repository.
 4. Run the Windows smoke tests from the workflow.
 
 ## Versioning and changelog
 
 - Follow semantic versioning.
 - Update `src/portscanner/__init__.py`, `build_info.py`, and `CHANGELOG.md`.
-- Rebuild the Linux zipapp and Windows executables for release changes.
-- Update `SHA256SUMS` whenever a committed binary changes.
+- Rebuild the Linux zipapp for release changes.
+- Update `SHA256SUMS` whenever the committed zipapp changes.
+- Build Windows executables through the workflow; they are not committed.
 
 ## Pull requests
 

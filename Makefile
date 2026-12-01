@@ -4,7 +4,7 @@ BINARY := portscanner
 VERSION ?= $(shell PYTHONPATH=src $(PYTHON) -c "from portscanner import __version__; print(__version__)")
 SOURCES := $(shell find src -name '*.py')
 
-.PHONY: all build run test lint check dist install uninstall clean
+.PHONY: all build run test lint check verify-artifact dist install uninstall clean
 
 all: build
 
@@ -24,7 +24,10 @@ test:
 lint:
 	ruff check src tests packaging
 
-check: lint test
+check: lint test verify-artifact
+
+verify-artifact: $(BINARY)
+	$(PYTHON) scripts/verify_artifact.py
 
 dist: $(BINARY)
 	tar -czf portscanner-$(VERSION)-linux.tar.gz \

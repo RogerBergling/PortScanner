@@ -2,8 +2,8 @@
 
 from __future__ import annotations
 
-BUILD_NUMBER = "20261103.1"
-BUILD_TIMESTAMP = "2026-11-03 16:56 UTC"
+BUILD_NUMBER = "20261201.1406"
+BUILD_TIMESTAMP = "2026-12-01 14:06 UTC"
 
 
 def build_label() -> str:

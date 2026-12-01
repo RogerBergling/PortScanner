@@ -6,9 +6,11 @@
 
 - `PortScanner.exe` — graphical interface
 - `PortScannerCLI.exe` — console automation
-- Both are self-contained and run without Python installed.
+- Both are self-contained and run without Python installed, but they are built
+  by the Windows build workflow rather than committed to the repository.
+- Build or download the workflow artifact, then verify its generated SHA-256
+  checksum before deployment.
 - Run as a standard user; administrator rights are not required.
-- Verify hashes in `SHA256SUMS` before deployment.
 
 ### Linux
 
@@ -74,7 +76,8 @@ OS/MDM policy.
 
 ## Hardening checklist
 
-- Verify `SHA256SUMS` before deployment.
+- Verify `SHA256SUMS` for the Linux zipapp and the workflow-generated checksum
+  for Windows executables before deployment.
 - Run as a non-administrator.
 - Keep Windows and Linux Python/Tk installations patched.
 - Restrict egress/ingress according to the scanning role.

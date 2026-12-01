@@ -86,6 +86,7 @@ jobs:
       - name: Build and verify zipapp
         run: |
           make build
+          make verify-artifact
           ./portscanner --version
           ./portscanner scan --help >/dev/null
           make dist
