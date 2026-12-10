@@ -1,6 +1,6 @@
-> **Live demos and hosted apps:** <https://blog.bergling.net/apps/>
-
 # PortScanner
+
+> **Live demos and hosted apps:** <https://blog.bergling.net/apps/>
 
 Fast TCP/UDP port scanner for Linux and Windows 11 with a graphical interface.
 No root privileges and no third-party runtime packages.
@@ -16,6 +16,20 @@ No root privileges and no third-party runtime packages.
 [CLI](#headless-cli) ·
 [Build from source](#build-from-source) ·
 [Security](#security-and-dependency-updates)
+
+<img src="docs/portscanner.svg" alt="PortScanner icon" width="96" height="96">
+
+[![blog.bergling.net](https://img.shields.io/badge/blog-blog.bergling.net-21759b?logo=wordpress&logoColor=white)](https://blog.bergling.net)
+
+## Screenshots
+
+![PortScanner GUI showing sample scan results](docs/screenshots/gui.png)
+
+*GUI with sample TCP results.*
+
+![PortScanner CLI showing a local scan](docs/screenshots/cli.png)
+
+*Headless CLI scan with text output.*
 
 ## The easy way to get started
 
@@ -87,16 +101,6 @@ sudo pacman -S tk
 
 > Only scan systems you own or are explicitly authorized to test. Unauthorized
 > port scanning may be illegal.
-
-## Screenshots
-
-![PortScanner GUI showing sample scan results](docs/screenshots/gui.png)
-
-*GUI with sample TCP results.*
-
-![PortScanner CLI showing a local scan](docs/screenshots/cli.png)
-
-*Headless CLI scan with text output.*
 
 ## Features
 
